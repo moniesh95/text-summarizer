@@ -1,0 +1,5 @@
+streamlit
+google-generativeai
+newspaper3k
+python-dotenv
+lxml_html_clean
