@@ -12,7 +12,7 @@ A web app that condenses long articles into concise summaries using Google's Gem
 ## Tech Stack
 - Python
 - Streamlit (UI)
-- Google Gemini API (`gemini-2.5-flash`)
+- Google Gemini API (`gemini-3.6-flash`)
 - newspaper3k (article extraction)
 
 ## Run Locally
